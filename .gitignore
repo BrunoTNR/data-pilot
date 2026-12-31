@@ -1,13 +1,8 @@
-# Segredos: nunca envie sua chave para o GitHub.
 .env
 .streamlit/secrets.toml
-
-# Ambiente Python e arquivos temporários.
 .venv/
 venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-
-# Arquivo tratado é recriado pelo script de preparação.
 data/sales_clean.csv
