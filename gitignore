@@ -1,0 +1,23 @@
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+
+# Dados tratados gerados localmente (manter data/sales.csv versionado)
+data/sales_clean.csv
+
+# Segredos locais do Streamlit
+.streamlit/secrets.toml
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
