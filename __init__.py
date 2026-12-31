@@ -1,1 +1,1 @@
-"""Páginas Streamlit do Data Pilot."""
+"""Módulos do Data Pilot."""
